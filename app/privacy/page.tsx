@@ -3,21 +3,21 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | UMKWiFi",
-  description: "Privacy policy for the UMKWiFi website and browser extension.",
+  title: "Privacy Policy | CampusTap",
+  description: "Privacy policy for the CampusTap website and browser extension.",
 };
 
 export default function PrivacyPolicy() {
   return (
     <main className="site-shell policy-shell">
       <header className="site-header">
-        <Link className="brand" href="/" aria-label="UMKWiFi home">
+        <Link className="brand" href="/" aria-label="CampusTap home">
           <span className="brand-mark">
             <Image src="/logo.png" alt="" width={68} height={68} priority />
           </span>
           <span className="brand-copy">
             <small>ONE CAMPUS, ONE CONNECTION.</small>
-            <strong>UMKWiFi</strong>
+            <strong>CampusTap</strong>
           </span>
         </Link>
         <Link className="policy-back-link" href="/">
@@ -32,12 +32,12 @@ export default function PrivacyPolicy() {
           <p className="eyebrow">LEGAL / PRIVACY</p>
           <h1 id="policy-title">Privacy Policy</h1>
           <p className="policy-lede">
-            This privacy policy explains how the independent, student-made UMKWiFi
+            This privacy policy explains how the independent, student-made CampusTap
             project handles information when you use its website or browser extension.
           </p>
           <ul className="policy-meta">
             <li><strong>Effective date:</strong> 8 November 2026</li>
-            <li><strong>Applies to:</strong> UMKWiFi website and extension</li>
+            <li><strong>Applies to:</strong> CampusTap website and extension</li>
             <li><strong>Jurisdiction:</strong> Malaysia</li>
           </ul>
         </header>
@@ -47,8 +47,8 @@ export default function PrivacyPolicy() {
         <section>
           <h2>1. Information we collect</h2>
           <p>
-            UMKWiFi does not collect, store, or share personal data through this website
-            or the UMKWiFi Extension.
+            CampusTap does not collect, store, or share personal data through this website
+            or the CampusTap extension.
           </p>
         </section>
 
@@ -63,7 +63,7 @@ export default function PrivacyPolicy() {
         <section>
           <h2>3. Data sharing and retention</h2>
           <p>
-            Because UMKWiFi does not collect personal data, there is no personal data to
+            Because CampusTap does not collect personal data, there is no personal data to
             retain, sell, rent, or disclose to third parties.
           </p>
         </section>
@@ -73,7 +73,7 @@ export default function PrivacyPolicy() {
           <p>
             The website may link to external websites, including the official Universiti
             Malaysia Kelantan website. Their privacy practices are governed by their own
-            policies, and UMKWiFi is not responsible for their content or practices.
+            policies, and CampusTap is not responsible for their content or practices.
           </p>
         </section>
 
@@ -94,21 +94,20 @@ export default function PrivacyPolicy() {
         </section>
 
         <blockquote>
-          <strong>Project disclaimer:</strong> UMKWiFi is an independent student-made
-          project, not an official UMK project or service. The name is used because this
-          project connects to UMK’s Wi-Fi network.
+          <strong>Project disclaimer:</strong> CampusTap is an independent student-made
+          project, not an official UMK project or service. It connects to UMK’s Wi-Fi
+          network.
         </blockquote>
       </article>
 
       <footer className="site-footer policy-footer">
-        <span>UMK WIFI / CAMPUS NETWORK</span>
+        <span>CAMPUSTAP / CAMPUS WI-FI</span>
         <Link href="/">HOME</Link>
         <div className="project-disclaimer">
           <strong>PROJECT DISCLAIMER</strong>
           <p>
-            UMKWiFi is an independent student-made project, not an official UMK project
-            or service. The name is used because this project connects to UMK’s Wi-Fi
-            network.
+            CampusTap is an independent student-made project, not an official UMK
+            project or service. It connects to UMK’s Wi-Fi network.
           </p>
         </div>
       </footer>
