@@ -1,6 +1,6 @@
-# Web_UMKWifi
+# CampusTap
 
-Launching-soon website for UMK WiFi, built with Next.js and TypeScript.
+CampusTap website for a campus Wi-Fi browser extension, built with Next.js and TypeScript.
 
 Repository target: `yongjern/Web_UMKWifi`
 

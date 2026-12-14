@@ -16,32 +16,34 @@ export const metadata: Metadata = {
   metadataBase: process.env.VERCEL_URL
     ? new URL(`https://${process.env.VERCEL_URL}`)
     : new URL("http://localhost:3000"),
-  title: "UMKWiFi — Available on Microsoft Edge",
-  description: "The official UMKWiFi extension is now available on Microsoft Edge Add-ons.",
+  applicationName: "CampusTap",
+  title: "CampusTap — Campus Wi-Fi for Microsoft Edge",
+  description: "CampusTap is a browser extension for connecting to UMK Wi-Fi through Microsoft Edge.",
+  themeColor: "#040836",
   icons: {
     icon: "/logo.png",
     shortcut: "/logo.png",
     apple: "/logo.png",
   },
   openGraph: {
-    title: "UMKWiFi — Available on Microsoft Edge",
-    description: "The official UMKWiFi extension is now available on Microsoft Edge Add-ons.",
-    siteName: "UMKWiFi",
+    title: "CampusTap — Campus Wi-Fi for Microsoft Edge",
+    description: "CampusTap is a browser extension for connecting to UMK Wi-Fi through Microsoft Edge.",
+    siteName: "CampusTap",
     images: [
       {
-        url: "/logo.png",
-        width: 128,
-        height: 128,
-        alt: "UMKWiFi logo",
+        url: "/background.png",
+        width: 1672,
+        height: 942,
+        alt: "CampusTap campus Wi-Fi extension",
       },
     ],
     type: "website",
   },
   twitter: {
-    card: "summary",
-    title: "UMKWiFi — Available on Microsoft Edge",
-    description: "The official UMKWiFi extension is now available on Microsoft Edge Add-ons.",
-    images: ["/logo.png"],
+    card: "summary_large_image",
+    title: "CampusTap — Campus Wi-Fi for Microsoft Edge",
+    description: "CampusTap is a browser extension for connecting to UMK Wi-Fi through Microsoft Edge.",
+    images: ["/background.png"],
   },
 };
 
